@@ -1,0 +1,20 @@
+LINK APLIKASI INTERAKTIF (STREAMLIT)
+====================================
+
+Nama Aplikasi  : BliMart Analytics & Smart Shopping App
+File Utama     : app.py
+Paket Deploy   : output/BliMart_Streamlit_Deploy.zip
+
+1. Menjalankan Secara Lokal:
+   streamlit run app.py
+   URL Lokal   : http://localhost:8501
+
+2. Link Deployment Streamlit Community Cloud:
+   [TEMPELKAN LINK HASIL DEPLOY STREAMLIT CLOUD DI SINI, MISAL: https://blimart-analytics.streamlit.app]
+
+   Langkah Publish Sendiri ke GitHub & Streamlit:
+   a. Ekstrak file BliMart_Streamlit_Deploy.zip (atau buka folder proyek ini).
+   b. Buat repository baru di https://github.com (pilih Public), lalu upload seluruh isi folder tersebut (pastikan app.py, requirements.txt, .streamlit/config.toml, src/analysis_engine.py, dan data/Groceries_dataset.csv ikut terunggah).
+   c. Buka https://share.streamlit.io -> login dengan GitHub -> klik "Create app".
+   d. Pilih Repository, Branch (main), dan Main file path: app.py -> klik "Deploy!".
+   e. Setelah live, salin URL publiknya ke baris di atas dan ke file presentasi PowerPoint.
